@@ -1,0 +1,5 @@
+# runtime
+.vs/
+
+# build
+*.exe
